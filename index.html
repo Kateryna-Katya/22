@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <?= $domainTitle ?> — IT-школа нового поколения
+    </title>
+<link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='20' y='20' width='60' height='60' rx='12' fill='%238b5cf6'/%3E%3Cpath d='M35 40 L50 25 L65 40 L50 55 Z' fill='white' opacity='0.9'/%3E%3Cpath d='M35 60 L50 45 L65 60 L50 75 Z' fill='white' opacity='0.6'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Montserrat:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="./#hero" class="logo">
+                    <span class="logo__icon"></span>
+                    <span class="logo__text">
+                        <?= $domainTitle ?>
+                    </span>
+                </a>
+
+                <ul class="menu">
+                    <li><a href="./#hero" class="menu__link">Главная</a></li>
+                    <li><a href="./#courses" class="menu__link">Курсы</a></li>
+                    <li><a href="./#method" class="menu__link">Методология</a></li>
+                    <li><a href="./#career" class="menu__link">Карьера</a></li>
+                    <li><a href="./#reviews" class="menu__link">Отзывы</a></li>
+                </ul>
+
+                <a href="./#contact" class="btn btn--outline hide-mobile">Связаться</a>
+
+                <button class="burger" aria-label="Menu">
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<section class="hero" id="hero">
+    <div id="hero-canvas" class="hero__canvas"></div>
+
+    <div class="container">
+        <div class="hero__layout">
+            <div class="hero__content">
+                <div class="hero__tag-wrapper">
+                    <span class="hero__tag"> <i class="fa-solid fa-code"></i> Платформа года</span>
+                </div>
+                <h1 class="hero__title">
+                    Переосмыслите <br>
+                    <span class="text-accent-stroke">подход к развитию</span>
+                </h1>
+                <p class="hero__description">
+                    Технологии нового поколения для тех, кто готов строить цифровую инфраструктуру будущего. Легко
+                    разобраться без опыта. Пошаговый путь, понятный каждому.
+                </p>
+                <div class="hero__btns">
+                    <a href="#contact" class="btn btn--main">Запросить доступ</a>
+                    <a href="#courses" class="btn btn--secondary">Оценить перспективы</a>
+                </div>
+            </div>
+
+            <div class="hero__terminal hide-mobile">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <div class="terminal-body">
+                        <code id="typewriter"></code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="courses" id="courses">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Выберите свой <span class="text-gradient">вектор роста</span></h2>
+            <p class="section-subtitle">Решения, которые меняют правила игры. Практики, применимые уже сегодня.</p>
+        </div>
+
+        <div class="courses__grid">
+            <div class="course-card" data-tilt>
+                <div class="course-card__inner">
+                    <div class="course-card__icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div class="course-card__badge">Fullstack</div>
+                    <h3 class="course-card__title">Web Architecture</h3>
+                    <p class="course-card__text">Постройте карьеру, которая работает на вас, освоив передовую цифровую
+                        инфраструктуру.</p>
+                    <div class="course-card__footer">
+                        <span class="difficulty"><span></span><span></span><span></span></span>
+                        <a href="#contact" class="course-link"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" data-tilt>
+                <div class="course-card__inner">
+                    <div class="course-card__icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="course-card__badge">AI & ML</div>
+                    <h3 class="course-card__title">AI-инструменты</h3>
+                    <p class="course-card__text">Инновационная технология внедрения нейросетей в реальные бизнес-задачи.
+                    </p>
+                    <div class="course-card__footer">
+                        <span class="difficulty"><span></span><span></span><span class="off"></span></span>
+                        <a href="#contact" class="course-link"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card" data-tilt>
+                <div class="course-card__inner">
+                    <div class="course-card__icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="course-card__badge">Security</div>
+                    <h3 class="course-card__title">Cyber Infrastructure</h3>
+                    <p class="course-card__text">Оценить перспективы проекта и защитить данные на уровне мировых
+                        стандартов.</p>
+                    <div class="course-card__footer">
+                        <span class="difficulty"><span></span><span></span><span></span></span>
+                        <a href="#contact" class="course-link"><i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="methodology" id="method">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Наша <span class="text-gradient">методология</span></h2>
+            <p class="section-subtitle">Экспертная поддержка на всех этапах. Откройте новые возможности с нами.</p>
+        </div>
+
+        <div class="methodology__grid">
+            <div class="flip-card">
+                <div class="flip-card__inner">
+                    <div class="flip-card__front">
+                        <div class="flip-card__icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3 class="flip-card__title">Инновации</h3>
+                    </div>
+                    <div class="flip-card__back">
+                        <p class="flip-card__description">Передовая цифровая инфраструктура для обучения будущих лидеров
+                            рынка.</p>
+                        <a href="#contact" class="btn btn--small">Детали</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-card__inner">
+                    <div class="flip-card__front">
+                        <div class="flip-card__icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="flip-card__title">Live Coding</h3>
+                    </div>
+                    <div class="flip-card__back">
+                        <p class="flip-card__description">Разбор реальных задач в прямом эфире с ведущими инженерами
+                            Европы.</p>
+                        <a href="#contact" class="btn btn--small">Детали</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-card__inner">
+                    <div class="flip-card__front">
+                        <div class="flip-card__icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3 class="flip-card__title">AI Integration</h3>
+                    </div>
+                    <div class="flip-card__back">
+                        <p class="flip-card__description">Использование нейросетей для ускорения написания кода в 3
+                            раза.</p>
+                        <a href="#contact" class="btn btn--small">Детали</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="career" id="career">
+    <div class="container">
+        <div class="career__layout">
+            <div class="career__info">
+                <h2 class="section-title">Твоя <span class="text-gradient">карьерная матрица</span></h2>
+                <p class="career__text">Постройте карьеру, которая работает на вас. Мы не просто учим — мы интегрируем
+                    вас в глобальное IT-сообщество.</p>
+                <ul class="career__benefits">
+                    <li><i class="fa-solid fa-check"></i> Поддержка при релокации в ЕС</li>
+                    <li><i class="fa-solid fa-check"></i> Доступ к закрытым вакансиям</li>
+                    <li><i class="fa-solid fa-check"></i> Подготовка к интервью на английском</li>
+                </ul>
+                <a href="#contact" class="btn btn--outline">Запросить план роста</a>
+            </div>
+            <div class="career__steps">
+                <div class="step-card">
+                    <div class="step-card__num">01</div>
+                    <div class="step-card__content">
+                        <h4>Старт и аудит</h4>
+                        <p>Оцениваем перспективы проекта и ваши текущие навыки.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-card__num">02</div>
+                    <div class="step-card__content">
+                        <h4>Deep Dive</h4>
+                        <p>Погружение в технологию нового поколения под присмотром ментора.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-card__num">03</div>
+                    <div class="step-card__content">
+                        <h4>Job Offer</h4>
+                        <p>Выход на рынок Европы с сильным портфолио.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Что говорят <span class="text-gradient">наши студенты</span></h2>
+        </div>
+
+        <div class="reviews__slider swiper">
+<div class="swiper-wrapper">
+    <div class="swiper-slide review-card">
+        <div class="review-card__header">
+            <img src="./img/one.jpg" alt="Marc Durand" class="review-card__img">
+            <div>
+                <h4 class="review-card__name">Marc Durand</h4>
+                <p class="review-card__pos">Frontend Developer, Paris</p>
+            </div>
+        </div>
+        <p class="review-card__text">"Это платформа года. Благодаря AI-инструментам я смог освоить React за 2 месяца и
+            найти работу во Франции. Методологии действительно работают."</p>
+    </div>
+
+    <div class="swiper-slide review-card">
+        <div class="review-card__header">
+            <img src="./img/two.jpg" alt="Sophie Martin" class="review-card__img">
+            <div>
+                <h4 class="review-card__name">Sophie Martin</h4>
+                <p class="review-card__pos">UI/UX Designer, Lyon</p>
+            </div>
+        </div>
+        <p class="review-card__text">"Переосмыслила свой подход к дизайну. Пошаговый путь, понятный каждому, позволил
+            мне внедрить нейросети в мой рабочий процесс за считанные недели."</p>
+    </div>
+
+    <div class="swiper-slide review-card">
+        <div class="review-card__header">
+            <img src="./img/three.jpg" alt="Lucas Bernard" class="review-card__img">
+            <div>
+                <h4 class="review-card__name">Lucas Bernard</h4>
+                <p class="review-card__pos">Backend Engineer, Nice</p>
+            </div>
+        </div>
+        <p class="review-card__text">"Экспертная поддержка на всех этапах обучения. Я пришел без опыта, но передовая
+            цифровая инфраструктура школы помогла мне быстро войти в ритм IT-индустрии."</p>
+    </div>
+
+    <div class="swiper-slide review-card">
+        <div class="review-card__header">
+            <img src="./img/four.jpg" alt="Amélie Petit" class="review-card__img">
+            <div>
+                <h4 class="review-card__name">Amélie Petit</h4>
+                <p class="review-card__pos">Data Analyst, Bordeaux</p>
+            </div>
+        </div>
+        <p class="review-card__text">"Технологии нового поколения — это не просто слова. Реальные проекты и практика
+            помогли мне получить предложение от международной компании."</p>
+    </div>
+</div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact__grid">
+            <div class="contact__info">
+                <h2 class="section-title">Готовы к <span class="text-gradient">апгрейду?</span></h2>
+                <p class="contact__text">Заполните форму, и наши эксперты свяжутся с вами в течение 15 минут для
+                    бесплатной консультации по всем вопросам.</p>
+
+                <div class="contact__details">
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fa-solid fa-headset"></i></div>
+                        <div>
+                            <h5>Экспертная поддержка</h5>
+                            <p>Мы на связи 24/7 по всей Европе</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <div>
+                            <h5>Прямая связь</h5>
+                            <p>team@
+                                <?= $fullDomain ?>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__form-wrapper">
+                <form id="ajax-form" class="form">
+                    <div class="form__group">
+                        <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" name="email" class="form__input" placeholder="Email" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" name="phone" id="phone" class="form__input" placeholder="Телефон (только цифры)" inputmode="numeric"
+                            required>
+                    </div>
+
+                    <div class="form__captcha">
+                        <label for="captcha" id="captcha-label" class="form__label"></label>
+                        <input type="number" id="captcha-input" class="form__input" placeholder="Ответ" required>
+                    </div>
+
+                    <div class="form__agree">
+                        <label class="checkbox">
+                            <input type="checkbox" required>
+                            <span class="checkbox__checkmark"></span>
+                            <span class="checkbox__text">Я согласен с <a href="./personal-data-policy.php">политикой
+                                    обработки данных</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn--main btn--full">Запросить доступ</button>
+
+                    <div id="form-message" class="form__message"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="./#hero" class="logo footer__logo">
+                        <span class="logo__icon"></span>
+                        <span class="logo__text">
+                            <?= $domainTitle ?>
+                        </span>
+                    </a>
+                    <p class="footer__description">Инновационная технология обучения, которая меняет правила игры в
+                        IT-образовании.</p>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__list">
+                        <li><a href="./#courses">Курсы</a></li>
+                        <li><a href="./#method">Методология</a></li>
+                        <li><a href="./#career">Карьера</a></li>
+                        <li><a href="./#contact">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Документы</h4>
+                    <ul class="footer__list">
+<li><a href="./privacy.php">Privacy Policy</a></li>
+<li><a href="./cookies.php">Cookie Policy</a></li>
+<li><a href="./terms.php">Terms of Service</a></li>
+<li><a href="./return.php">Return Policy</a></li>
+<li><a href="./disclaimer.php">Disclaimer</a></li>
+<li><a href="./contact.php">Contact Us</a></li>
+<li><a href="./personal-data-policy.php">Data Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contacts">
+                        <li><i class="fa-solid fa-phone"></i> +33189480534</li>
+                        <li><i class="fa-solid fa-envelope"></i> hello@
+                            <?= $fullDomain ?>
+                        </li>
+                        <li><i class="fa-solid fa-location-dot"></i> 24 Rue de la Paix, 75002 Paris, France</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026
+                    <?= $domainTitle ?>. Все права защищены. Платформа уже доступна в Европе.
+                </p>
+            </div>
+        </div>
+    </footer>
+<div id="cookie-popup" class="cookie-popup">
+    <div class="cookie-popup__content">
+        <div class="cookie-popup__icon"><i class="fa-solid fa-cookie-bite"></i></div>
+        <div class="cookie-popup__text">
+            Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
+                политике</a>.
+        </div>
+        <button id="cookie-accept" class="btn btn--small btn--primary">Принять</button>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+
+<script src="https://unpkg.com/typeit@8.7.1/dist/index.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+
+</html>
