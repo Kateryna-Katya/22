@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 loop: true,
                 waitUntilVisible: true
             })
-            .type("git clone <?= $domainSlug ?>.fit", {delay: 1000})
+            .type("git clone your project", {delay: 1000})
             .break().type("> Loading AI-modules...")
             .pause(1000).delete().type("Готовы начать карьеру в IT?")
             .go();

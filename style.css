@@ -1,10 +1,10 @@
 :root {
-    --bg-color: #0a0b10;
+    --bg-color: #7f8edb;
     --card-bg: #161821;
     --accent: #8b5cf6;
     --accent-glow: rgba(139, 92, 246, 0.4);
     --text-main: #e2e8f0;
-    --text-dim: #94a3b8;
+    --text-dim: #faf6fc;
     --white: #ffffff;
     --font-main: 'Montserrat', sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
